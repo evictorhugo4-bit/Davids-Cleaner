@@ -1,31 +1,30 @@
-# David's Cleaner — el limpiador de David
+# David's Cleaner 2.0 — el limpiador de David
 
-App de limpieza para Android estilo CCleaner, simple y en español.
+Limpiador para Android al estilo SD Maid, simple y en español.
 
-## Qué hace
-- **Pantalla principal:** medidor animado de almacenamiento usado + barra de RAM.
-- **ANALIZAR:** busca basura y la agrupa por categorías con casillas:
-  caché, miniaturas de fotos, temporales/.log, APKs descargados, carpetas vacías
-  y archivos grandes (+100 MB, desmarcados por defecto).
-- **LIMPIAR:** pide confirmación y muestra cuánto liberaste.
-- **LIBERAR RAM:** cierra procesos en segundo plano de otras apps.
+## Herramientas
+| | Herramienta | Qué hace |
+|---|---|---|
+| 🧹 | Limpiador del sistema | Temporales, .log, miniaturas, papeleras olvidadas, APKs, carpetas vacías, archivos grandes |
+| 👻 | Restos de apps | Carpetas que dejaron apps desinstaladas (Android/data, obb, media y sueltas) |
+| 📦 | Caché de apps | Mide la caché de cada app y la vacía sola usando accesibilidad (como SD Maid) |
+| 👯 | Duplicados | Archivos idénticos byte a byte; deja el más antiguo como original |
+| 📊 | Analizador | Navegás carpetas ordenadas por tamaño; mantené apretado para borrar |
+| 📱 | Administrar apps | Lista con tamaño, buscar, abrir, ajustes, desinstalar |
+| ⏰ | Programador | Limpieza automática diaria con notificación |
+| ⚡ | Liberar RAM | Cierra procesos en segundo plano |
 
-Límite de Android: ninguna app puede borrar la caché *interna* de otras apps (desde Android 6) sin root.
+En cada resultado podés tocar un grupo para ver y elegir los archivos uno por uno.
 
-## Cómo sacar el APK
+## Permisos que pide (solo cuando hacen falta)
+- **Acceso a todos los archivos**: para analizar el almacenamiento.
+- **Acceso a datos de uso**: para medir la caché y el tamaño de las apps.
+- **Accesibilidad**: para vaciar la caché de otras apps. En Android 13+ primero hay que ir a
+  Ajustes › Aplicaciones › David's Cleaner › ⋮ › "Permitir configuración restringida".
 
-### Opción A — GitHub (sin instalar nada)
-1. Creá un repositorio nuevo en github.com y subí todo el contenido de esta carpeta
-   (incluida la carpeta oculta `.github`).
-2. Andá a la pestaña **Actions**: se compila solo (unos 3–5 minutos).
-3. Entrá a la ejecución terminada y bajá **DavidsCleaner-APK** (viene en un .zip con el APK adentro).
+## Firma
+El APK se firma con `app/davids.jks`, siempre la misma clave, así las versiones nuevas se instalan encima
+de las anteriores. No borres ese archivo.
 
-### Opción B — Android Studio
-1. Abrí Android Studio › **Open** › elegí la carpeta `DavidsCleaner`.
-2. Esperá que sincronice (si te ofrece crear/usar el Gradle Wrapper, aceptá).
-3. Menú **Build › Build App Bundle(s) / APK(s) › Build APK(s)**.
-4. El APK queda en `app/build/outputs/apk/`.
-
-## Instalar en el teléfono
-Pasá el APK al teléfono, abrilo y permití "instalar apps de origen desconocido".
-La primera vez que toques ANALIZAR te va a pedir el permiso **Acceso a todos los archivos**.
+## Compilar
+GitHub › pestaña Actions › bajar **DavidsCleaner-APK** cuando termina con ✅.

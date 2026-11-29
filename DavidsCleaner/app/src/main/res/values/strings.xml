@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">David\'s Cleaner</string>
+    <string name="acc_desc">Permite que David\'s Cleaner vacíe la caché de otras apps automáticamente: abre los Ajustes de cada app y toca \"Borrar caché\" por vos. Solo actúa cuando vos lo iniciás desde la herramienta Caché de apps, y nunca toca \"Borrar datos\".</string>
 </resources>
