@@ -5,6 +5,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: DavidsCleaner
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -19,4 +22,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: DavidsCleaner-APK
-          path: DavidsCleaner.apk
+          path: DavidsCleaner/DavidsCleaner.apk
